@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ibrahimawwab.github.io/awwab-academy/</loc></url>
+  <url><loc>https://ibrahimawwab.github.io/awwab-academy/subjects/medical-microbiology.html</loc></url>
+  <url><loc>https://ibrahimawwab.github.io/awwab-academy/subjects/clinical-microbiology.html</loc></url>
+  <url><loc>https://ibrahimawwab.github.io/awwab-academy/subjects/immunology.html</loc></url>
+  <url><loc>https://ibrahimawwab.github.io/awwab-academy/subjects/virology.html</loc></url>
+  <url><loc>https://ibrahimawwab.github.io/awwab-academy/subjects/antimicrobial-resistance.html</loc></url>
+  <url><loc>https://ibrahimawwab.github.io/awwab-academy/subjects/molecular-diagnostics.html</loc></url>
 </urlset>
