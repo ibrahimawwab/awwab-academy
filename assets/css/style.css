@@ -13,3 +13,22 @@
 @media(max-width:900px){.nav-wrap{gap:20px}.main-nav{gap:17px}.hero-grid{gap:10px}.hero-art{transform:scale(.88)}.course-grid{grid-template-columns:repeat(2,1fr)}.learning-grid{gap:45px}.about-grid{gap:50px}.resource-inner{gap:35px}}
 @media(max-width:680px){.container{width:min(100% - 34px,540px)}.site-header{height:66px}.nav-wrap{justify-content:space-between}.brand{font-size:17px}.menu-toggle{display:flex;flex-direction:column;gap:5px;border:0;background:transparent;padding:9px;margin-left:auto}.menu-toggle span{width:21px;height:2px;background:#314866;border-radius:3px}.main-nav{display:none;position:absolute;left:0;right:0;top:65px;background:#fff;padding:18px 24px 23px;border-bottom:1px solid var(--line);box-shadow:0 12px 18px #1d3c650d;align-items:flex-start;gap:17px;flex-direction:column}.main-nav.open{display:flex}.nav-actions{gap:5px}.language-select select{font-size:11px}.nav-signin{display:none}.hero{padding:54px 0 40px}.hero-grid{grid-template-columns:1fr;gap:4px}.hero h1{font-size:42px;letter-spacing:-1.8px}.hero-lead{font-size:15px}.hero-art{height:300px;transform:scale(.82);transform-origin:top center;margin-bottom:-48px}.trust-inner{padding:17px 0;align-items:flex-start;flex-direction:column;gap:10px}.trust-inner div{flex-wrap:wrap;gap:10px 14px}.trust-inner b{font-size:10px}.section{padding:62px 0}.section-heading{align-items:flex-start;flex-direction:column;margin-bottom:25px;gap:18px}.section-heading h2,.learning-copy h2,.about-grid h2{font-size:32px;letter-spacing:-1.2px}.search-box{width:100%}.course-grid{grid-template-columns:1fr;gap:15px}.course-visual{height:135px}.course-info p{min-height:0}.learning-band{padding:55px 0}.learning-grid{grid-template-columns:1fr;gap:10px}.learning-illustration{height:245px}.learning-copy>p{font-size:13px}.about-grid{grid-template-columns:1fr;gap:15px}.about-section{padding:60px 0}.resource-inner{grid-template-columns:1fr;gap:25px}.resource-inner h2{font-size:30px}.footer-top{align-items:flex-start;flex-wrap:wrap;gap:15px}.footer-top>p{width:100%;order:3;margin:0}.footer-links{width:100%;flex-wrap:wrap;gap:12px 19px}.footer-bottom{align-items:flex-start;flex-direction:column;justify-content:center;gap:4px;padding:12px 0}.hero-actions{gap:18px}.button{padding:11px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+/* Founder academic profile */
+.founder-section{padding:92px 0;background:#fff}
+.founder-grid{display:grid;grid-template-columns:.82fr 1.18fr;align-items:center;gap:76px}
+.founder-photo-wrap{position:relative;max-width:430px}
+.founder-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border-radius:18px;box-shadow:0 22px 55px #173a6a20;background:#edf2f8}
+.founder-photo-caption{position:absolute;left:18px;bottom:18px;padding:10px 14px;border-radius:9px;background:#fff;color:#334967;font-size:11px;font-weight:700;box-shadow:0 6px 22px #173a6a20}
+.founder-caption-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#00a878;margin-right:7px}
+.founder-kicker{font-family:Manrope,sans-serif;font-size:14px;font-weight:800;color:#536b8d;letter-spacing:.2px;margin:18px 0 0}
+.founder-copy h2{font-family:Manrope,sans-serif;font-size:clamp(34px,4vw,46px);line-height:1.14;letter-spacing:-1.8px;margin:9px 0 19px}
+.founder-copy h2 span{color:var(--blue)}
+.founder-copy>p:not(.founder-kicker){font-size:14px;line-height:1.9;color:#687b94;max-width:650px}
+.founder-focus{margin-top:24px;padding-top:19px;border-top:1px solid var(--line)}
+.founder-focus>span{font-size:9px;letter-spacing:1.4px;font-weight:800;color:#8493a8}
+.founder-focus>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.founder-focus b{font-size:10px;font-weight:700;color:#31557f;background:#f0f5fc;border:1px solid #e1eaf6;border-radius:20px;padding:7px 11px}
+.founder-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:23px}
+.founder-links a{font-size:11px;font-weight:800;color:var(--blue)}
+.founder-links a:hover{text-decoration:underline}
+@media(max-width:680px){.founder-section{padding:62px 0}.founder-grid{grid-template-columns:1fr;gap:31px}.founder-photo-wrap{max-width:100%;width:min(100%,390px);margin:auto}.founder-copy h2{font-size:33px}}
